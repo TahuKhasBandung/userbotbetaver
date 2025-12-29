@@ -1,2 +1,0 @@
-# userbotbetaver
-UBOT BUATAN CHATGPT
